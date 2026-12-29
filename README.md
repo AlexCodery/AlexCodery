@@ -13,11 +13,11 @@
 
 ## 👋 About Me
 
-- 🔭 Currently working on **YOUR CURRENT PROJECT**
-- 🌱 Currently learning **YOUR NEW SKILL**
-- 💬 Ask me about **YOUR TOPICS**
-- 🤝 Open to collaborating on **YOUR INTERESTS**
-- ⚡ Fun fact: **SOMETHING ABOUT YOU**
+- 🔭 Currently working on Roblox game called 
+- 🌱 Currently learning Java 
+- 💬 Ask me about Fisch if you know the game
+- 🤝 Open to collaborating on Roblox game developing
+- ⚡ Fun fact: i once fished 4 fish in one cast!
 
 ---
 
